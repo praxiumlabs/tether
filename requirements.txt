@@ -1,0 +1,31 @@
+# Tether Backend - Phase 1 Dependencies
+# FastAPI Core
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# HTTP Client
+aiohttp==3.9.3
+
+# Fal.ai SDK
+fal-client==0.4.1
+
+# Validation & Settings
+pydantic==2.6.1
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# Async Support
+anyio==4.3.0
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Image Processing (for thumbnail extraction if needed)
+Pillow==10.2.0
+
+# Supabase (for Phase 2)
+supabase==2.4.0
+
+# Type hints
+typing-extensions==4.10.0
